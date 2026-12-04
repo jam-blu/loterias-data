@@ -2,6 +2,41 @@
     "megasena": [
         {
             "identificacao": {
+                "concurso": 3094,
+                "data": "03/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "01",
+                    "09",
+                    "17",
+                    "22",
+                    "28",
+                    "53"
+                ],
+                "campos_especiais": []
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 98,
+                    "valor_individual": 20333.05
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 5748,
+                    "valor_individual": 495.23
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 3093,
                 "data": "01/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
@@ -1397,41 +1432,6 @@
                     "faixa_nome": "4 acertos",
                     "ganhadores": 5268,
                     "valor_individual": 735.73
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3053,
-                "data": "03/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "13",
-                    "25",
-                    "35",
-                    "39",
-                    "51"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 50,
-                    "valor_individual": 36500.74
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 3297,
-                    "valor_individual": 912.43
                 }
             ]
         }
@@ -3337,6 +3337,59 @@
         }
     ],
     "timemania": [
+        {
+            "identificacao": {
+                "concurso": 2476,
+                "data": "03/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "06",
+                    "25",
+                    "29",
+                    "34",
+                    "53",
+                    "59",
+                    "69"
+                ],
+                "campos_especiais": [
+                    "AMERICA /MG"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 4,
+                    "valor_individual": 53699.23
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 204,
+                    "valor_individual": 1504.18
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 3681,
+                    "valor_individual": 10.5
+                },
+                {
+                    "faixa_nome": "3 acertos",
+                    "ganhadores": 35376,
+                    "valor_individual": 3.5
+                },
+                {
+                    "faixa_nome": "Time do Coração",
+                    "ganhadores": 16654,
+                    "valor_individual": 8.5
+                }
+            ]
+        },
         {
             "identificacao": {
                 "concurso": 2475,
@@ -5350,25 +5403,27 @@
                     "valor_individual": 8.5
                 }
             ]
-        },
+        }
+    ],
+    "diadesorte": [
         {
             "identificacao": {
-                "concurso": 2437,
-                "data": "03/09/2026",
+                "concurso": 1363,
+                "data": "03/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
             },
             "resultados": {
                 "dezenas": [
-                    "10",
+                    "03",
+                    "08",
+                    "19",
+                    "20",
                     "21",
                     "26",
-                    "30",
-                    "33",
-                    "51",
-                    "66"
+                    "29"
                 ],
                 "campos_especiais": [
-                    "ABC /RN"
+                    "Novembro"
                 ]
             },
             "financeiro": [
@@ -5379,33 +5434,26 @@
                 },
                 {
                     "faixa_nome": "6 acertos",
-                    "ganhadores": 3,
-                    "valor_individual": 44940.83
+                    "ganhadores": 45,
+                    "valor_individual": 2695.67
                 },
                 {
                     "faixa_nome": "5 acertos",
-                    "ganhadores": 143,
-                    "valor_individual": 1346.87
+                    "ganhadores": 1760,
+                    "valor_individual": 25.0
                 },
                 {
                     "faixa_nome": "4 acertos",
-                    "ganhadores": 2601,
-                    "valor_individual": 10.5
+                    "ganhadores": 21728,
+                    "valor_individual": 5.0
                 },
                 {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 23971,
-                    "valor_individual": 3.5
-                },
-                {
-                    "faixa_nome": "Time do Coração",
-                    "ganhadores": 9421,
-                    "valor_individual": 8.5
+                    "faixa_nome": "Mês da Sorte",
+                    "ganhadores": 77314,
+                    "valor_individual": 2.5
                 }
             ]
-        }
-    ],
-    "diadesorte": [
+        },
         {
             "identificacao": {
                 "concurso": 1362,
@@ -8909,54 +8957,6 @@
                     "valor_individual": 2.5
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 1289,
-                "data": "03/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "03",
-                    "06",
-                    "08",
-                    "20",
-                    "26",
-                    "30"
-                ],
-                "campos_especiais": [
-                    "Fevereiro"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 15,
-                    "valor_individual": 4167.32
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 884,
-                    "valor_individual": 25.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 10700,
-                    "valor_individual": 5.0
-                },
-                {
-                    "faixa_nome": "Mês da Sorte",
-                    "ganhadores": 33912,
-                    "valor_individual": 2.5
-                }
-            ]
         }
     ],
     "supersete": [
@@ -10572,6 +10572,45 @@
         }
     ],
     "quina": [
+        {
+            "identificacao": {
+                "concurso": 7177,
+                "data": "03/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "34",
+                    "49",
+                    "50",
+                    "59",
+                    "71"
+                ],
+                "campos_especiais": []
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 13,
+                    "valor_individual": 22601.33
+                },
+                {
+                    "faixa_nome": "3 acertos",
+                    "ganhadores": 1583,
+                    "valor_individual": 176.76
+                },
+                {
+                    "faixa_nome": "2 acertos",
+                    "ganhadores": 45706,
+                    "valor_individual": 6.12
+                }
+            ]
+        },
         {
             "identificacao": {
                 "concurso": 7176,
@@ -13184,48 +13223,63 @@
                     "valor_individual": 4.24
                 }
             ]
-        },
+        }
+    ],
+    "lotofacil": [
         {
             "identificacao": {
-                "concurso": 7109,
-                "data": "03/09/2026",
+                "concurso": 3845,
+                "data": "03/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
             },
             "resultados": {
                 "dezenas": [
-                    "27",
-                    "30",
-                    "61",
-                    "66",
-                    "70"
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08",
+                    "11",
+                    "13",
+                    "14",
+                    "17",
+                    "20",
+                    "21",
+                    "23",
+                    "25"
                 ],
                 "campos_especiais": []
             },
             "financeiro": [
                 {
-                    "faixa_nome": "5 acertos",
+                    "faixa_nome": "15 acertos",
                     "ganhadores": 0,
                     "valor_individual": 0.0
                 },
                 {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 25,
-                    "valor_individual": 20407.94
+                    "faixa_nome": "14 acertos",
+                    "ganhadores": 229,
+                    "valor_individual": 1907.43
                 },
                 {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 2942,
-                    "valor_individual": 165.16
+                    "faixa_nome": "13 acertos",
+                    "ganhadores": 8821,
+                    "valor_individual": 35.0
                 },
                 {
-                    "faixa_nome": "2 acertos",
-                    "ganhadores": 79955,
-                    "valor_individual": 6.07
+                    "faixa_nome": "12 acertos",
+                    "ganhadores": 105174,
+                    "valor_individual": 14.0
+                },
+                {
+                    "faixa_nome": "11 acertos",
+                    "ganhadores": 553251,
+                    "valor_individual": 7.0
                 }
             ]
-        }
-    ],
-    "lotofacil": [
+        },
         {
             "identificacao": {
                 "concurso": 3844,
@@ -16733,60 +16787,6 @@
                     "faixa_nome": "11 acertos",
                     "ganhadores": 19323208,
                     "valor_individual": 3.5
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3779,
-                "data": "03/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "03",
-                    "04",
-                    "05",
-                    "07",
-                    "08",
-                    "10",
-                    "11",
-                    "13",
-                    "14",
-                    "16",
-                    "17",
-                    "19",
-                    "23",
-                    "24",
-                    "25"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "15 acertos",
-                    "ganhadores": 7,
-                    "valor_individual": 532221.72
-                },
-                {
-                    "faixa_nome": "14 acertos",
-                    "ganhadores": 704,
-                    "valor_individual": 889.16
-                },
-                {
-                    "faixa_nome": "13 acertos",
-                    "ganhadores": 17324,
-                    "valor_individual": 35.0
-                },
-                {
-                    "faixa_nome": "12 acertos",
-                    "ganhadores": 179888,
-                    "valor_individual": 14.0
-                },
-                {
-                    "faixa_nome": "11 acertos",
-                    "ganhadores": 847986,
-                    "valor_individual": 7.0
                 }
             ]
         }
