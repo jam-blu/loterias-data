@@ -1,6 +1,6 @@
 {
     "metadados": {
-        "ultima_atualizacao": "21/12/2026 20:31",
+        "ultima_atualizacao": "22/12/2026 09:46",
         "total_loterias": 9
     },
     "loterias": {
@@ -2875,192 +2875,192 @@
             ]
         },
         "diadesorte": {
-            "ultimo_concurso_processado": 1377,
+            "ultimo_concurso_processado": 1378,
             "dezenas": [
                 {
                     "valor": "01",
                     "repeticoes": 267,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 1376
                 },
                 {
                     "valor": "02",
                     "repeticoes": 300,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 1368
                 },
                 {
                     "valor": "03",
-                    "repeticoes": 295,
-                    "atraso": 4,
-                    "ultimo_concurso": 1373
+                    "repeticoes": 296,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "04",
                     "repeticoes": 333,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 1376
                 },
                 {
                     "valor": "05",
                     "repeticoes": 302,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 1373
                 },
                 {
                     "valor": "06",
                     "repeticoes": 329,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "07",
                     "repeticoes": 338,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "08",
                     "repeticoes": 326,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "09",
                     "repeticoes": 317,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 1372
                 },
                 {
                     "valor": "10",
                     "repeticoes": 344,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 1371
                 },
                 {
                     "valor": "11",
                     "repeticoes": 332,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "12",
                     "repeticoes": 299,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 1367
                 },
                 {
                     "valor": "13",
-                    "repeticoes": 300,
-                    "atraso": 1,
-                    "ultimo_concurso": 1376
+                    "repeticoes": 301,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "14",
-                    "repeticoes": 302,
-                    "atraso": 7,
-                    "ultimo_concurso": 1370
+                    "repeticoes": 303,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "15",
-                    "repeticoes": 291,
-                    "atraso": 3,
-                    "ultimo_concurso": 1374
+                    "repeticoes": 292,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "16",
                     "repeticoes": 290,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 1372
                 },
                 {
                     "valor": "17",
                     "repeticoes": 316,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 1368
                 },
                 {
                     "valor": "18",
-                    "repeticoes": 300,
-                    "atraso": 3,
-                    "ultimo_concurso": 1374
+                    "repeticoes": 301,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "19",
                     "repeticoes": 307,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 1376
                 },
                 {
                     "valor": "20",
                     "repeticoes": 330,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 1373
                 },
                 {
                     "valor": "21",
                     "repeticoes": 311,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 1366
                 },
                 {
                     "valor": "22",
                     "repeticoes": 301,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 1365
                 },
                 {
                     "valor": "23",
                     "repeticoes": 315,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 1375
                 },
                 {
                     "valor": "24",
                     "repeticoes": 330,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 1376
                 },
                 {
                     "valor": "25",
                     "repeticoes": 303,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 1374
                 },
                 {
                     "valor": "26",
                     "repeticoes": 311,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 1375
                 },
                 {
                     "valor": "27",
-                    "repeticoes": 321,
+                    "repeticoes": 322,
                     "atraso": 0,
-                    "ultimo_concurso": 1377
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "28",
                     "repeticoes": 300,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 1374
                 },
                 {
                     "valor": "29",
-                    "repeticoes": 319,
-                    "atraso": 1,
-                    "ultimo_concurso": 1376
+                    "repeticoes": 320,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "30",
                     "repeticoes": 297,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "31",
                     "repeticoes": 313,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 }
             ],
@@ -3068,2052 +3068,2052 @@
                 {
                     "valor": "Abril",
                     "repeticoes": 126,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 1376
                 },
                 {
                     "valor": "Agosto",
                     "repeticoes": 109,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 1377
                 },
                 {
                     "valor": "Dezembro",
                     "repeticoes": 116,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 1365
                 },
                 {
                     "valor": "Fevereiro",
                     "repeticoes": 123,
-                    "atraso": 15,
+                    "atraso": 16,
                     "ultimo_concurso": 1362
                 },
                 {
                     "valor": "Janeiro",
                     "repeticoes": 96,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 1374
                 },
                 {
                     "valor": "Julho",
                     "repeticoes": 107,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 1370
                 },
                 {
                     "valor": "Junho",
                     "repeticoes": 114,
-                    "atraso": 18,
+                    "atraso": 19,
                     "ultimo_concurso": 1359
                 },
                 {
                     "valor": "Maio",
                     "repeticoes": 116,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 1368
                 },
                 {
                     "valor": "Março",
                     "repeticoes": 109,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 1369
                 },
                 {
                     "valor": "Novembro",
-                    "repeticoes": 133,
-                    "atraso": 5,
-                    "ultimo_concurso": 1372
+                    "repeticoes": 134,
+                    "atraso": 0,
+                    "ultimo_concurso": 1378
                 },
                 {
                     "valor": "Outubro",
                     "repeticoes": 124,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 1373
                 },
                 {
                     "valor": "Setembro",
                     "repeticoes": 104,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 1371
                 }
             ]
         },
         "supersete": {
-            "ultimo_concurso_processado": 936,
+            "ultimo_concurso_processado": 937,
             "dezenas": [
                 {
                     "valor": "10",
                     "repeticoes": 108,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "11",
                     "repeticoes": 92,
-                    "atraso": 15,
+                    "atraso": 16,
                     "ultimo_concurso": 921
                 },
                 {
                     "valor": "12",
-                    "repeticoes": 85,
+                    "repeticoes": 86,
                     "atraso": 0,
-                    "ultimo_concurso": 936
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "13",
                     "repeticoes": 99,
-                    "atraso": 17,
+                    "atraso": 18,
                     "ultimo_concurso": 919
                 },
                 {
                     "valor": "14",
                     "repeticoes": 94,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 930
                 },
                 {
                     "valor": "15",
                     "repeticoes": 103,
-                    "atraso": 16,
+                    "atraso": 17,
                     "ultimo_concurso": 920
                 },
                 {
                     "valor": "16",
                     "repeticoes": 93,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "17",
                     "repeticoes": 86,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 928
                 },
                 {
                     "valor": "18",
                     "repeticoes": 83,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 925
                 },
                 {
                     "valor": "19",
                     "repeticoes": 92,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 927
                 },
                 {
                     "valor": "20",
                     "repeticoes": 84,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 930
                 },
                 {
                     "valor": "21",
-                    "repeticoes": 91,
-                    "atraso": 5,
-                    "ultimo_concurso": 931
+                    "repeticoes": 92,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "22",
                     "repeticoes": 91,
-                    "atraso": 31,
+                    "atraso": 32,
                     "ultimo_concurso": 905
                 },
                 {
                     "valor": "23",
                     "repeticoes": 94,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "24",
                     "repeticoes": 89,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 927
                 },
                 {
                     "valor": "25",
                     "repeticoes": 105,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 929
                 },
                 {
                     "valor": "26",
                     "repeticoes": 91,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "27",
                     "repeticoes": 101,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 924
                 },
                 {
                     "valor": "28",
                     "repeticoes": 96,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "29",
                     "repeticoes": 93,
-                    "atraso": 14,
+                    "atraso": 15,
                     "ultimo_concurso": 922
                 },
                 {
                     "valor": "30",
                     "repeticoes": 92,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 929
                 },
                 {
                     "valor": "31",
                     "repeticoes": 100,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "32",
-                    "repeticoes": 92,
-                    "atraso": 19,
-                    "ultimo_concurso": 917
+                    "repeticoes": 93,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "33",
                     "repeticoes": 88,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "34",
                     "repeticoes": 101,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 928
                 },
                 {
                     "valor": "35",
                     "repeticoes": 108,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 932
                 },
                 {
                     "valor": "36",
                     "repeticoes": 84,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 926
                 },
                 {
                     "valor": "37",
                     "repeticoes": 93,
-                    "atraso": 23,
+                    "atraso": 24,
                     "ultimo_concurso": 913
                 },
                 {
                     "valor": "38",
                     "repeticoes": 90,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "39",
                     "repeticoes": 87,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 931
                 },
                 {
                     "valor": "40",
                     "repeticoes": 94,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "41",
                     "repeticoes": 93,
-                    "atraso": 28,
+                    "atraso": 29,
                     "ultimo_concurso": 908
                 },
                 {
                     "valor": "42",
                     "repeticoes": 94,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 929
                 },
                 {
                     "valor": "43",
-                    "repeticoes": 84,
-                    "atraso": 8,
-                    "ultimo_concurso": 928
+                    "repeticoes": 85,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "44",
                     "repeticoes": 83,
-                    "atraso": 76,
+                    "atraso": 77,
                     "ultimo_concurso": 860
                 },
                 {
                     "valor": "45",
                     "repeticoes": 101,
-                    "atraso": 14,
+                    "atraso": 15,
                     "ultimo_concurso": 922
                 },
                 {
                     "valor": "46",
                     "repeticoes": 102,
-                    "atraso": 13,
+                    "atraso": 14,
                     "ultimo_concurso": 923
                 },
                 {
                     "valor": "47",
                     "repeticoes": 98,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 931
                 },
                 {
                     "valor": "48",
                     "repeticoes": 78,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 924
                 },
                 {
                     "valor": "49",
                     "repeticoes": 108,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "50",
                     "repeticoes": 95,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "51",
                     "repeticoes": 70,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "52",
                     "repeticoes": 85,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 927
                 },
                 {
                     "valor": "53",
                     "repeticoes": 105,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "54",
                     "repeticoes": 92,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 930
                 },
                 {
                     "valor": "55",
                     "repeticoes": 100,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 924
                 },
                 {
                     "valor": "56",
                     "repeticoes": 101,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 928
                 },
                 {
                     "valor": "57",
-                    "repeticoes": 101,
-                    "atraso": 25,
-                    "ultimo_concurso": 911
+                    "repeticoes": 102,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "58",
                     "repeticoes": 99,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 933
                 },
                 {
                     "valor": "59",
                     "repeticoes": 87,
-                    "atraso": 13,
+                    "atraso": 14,
                     "ultimo_concurso": 923
                 },
                 {
                     "valor": "60",
                     "repeticoes": 106,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 932
                 },
                 {
                     "valor": "61",
                     "repeticoes": 82,
-                    "atraso": 28,
+                    "atraso": 29,
                     "ultimo_concurso": 908
                 },
                 {
                     "valor": "62",
                     "repeticoes": 81,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "63",
                     "repeticoes": 86,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 929
                 },
                 {
                     "valor": "64",
                     "repeticoes": 111,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 930
                 },
                 {
                     "valor": "65",
-                    "repeticoes": 79,
-                    "atraso": 20,
-                    "ultimo_concurso": 916
+                    "repeticoes": 80,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "66",
                     "repeticoes": 106,
-                    "atraso": 15,
+                    "atraso": 16,
                     "ultimo_concurso": 921
                 },
                 {
                     "valor": "67",
                     "repeticoes": 98,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 928
                 },
                 {
                     "valor": "68",
                     "repeticoes": 86,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "69",
                     "repeticoes": 100,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "70",
                     "repeticoes": 89,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 932
                 },
                 {
                     "valor": "71",
                     "repeticoes": 96,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 933
                 },
                 {
                     "valor": "72",
                     "repeticoes": 96,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 930
                 },
                 {
                     "valor": "73",
-                    "repeticoes": 101,
-                    "atraso": 31,
-                    "ultimo_concurso": 905
+                    "repeticoes": 102,
+                    "atraso": 0,
+                    "ultimo_concurso": 937
                 },
                 {
                     "valor": "74",
                     "repeticoes": 86,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 934
                 },
                 {
                     "valor": "75",
                     "repeticoes": 97,
-                    "atraso": 19,
+                    "atraso": 20,
                     "ultimo_concurso": 917
                 },
                 {
                     "valor": "76",
                     "repeticoes": 92,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 924
                 },
                 {
                     "valor": "77",
                     "repeticoes": 92,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 936
                 },
                 {
                     "valor": "78",
                     "repeticoes": 87,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 935
                 },
                 {
                     "valor": "79",
                     "repeticoes": 99,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 925
                 }
             ],
             "especiais": []
         },
         "quina": {
-            "ultimo_concurso_processado": 7191,
+            "ultimo_concurso_processado": 7192,
             "dezenas": [
                 {
                     "valor": "01",
                     "repeticoes": 423,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 7188
                 },
                 {
                     "valor": "02",
                     "repeticoes": 437,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 7188
                 },
                 {
                     "valor": "03",
                     "repeticoes": 402,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 7184
                 },
                 {
                     "valor": "04",
                     "repeticoes": 511,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 7191
                 },
                 {
                     "valor": "05",
-                    "repeticoes": 479,
-                    "atraso": 15,
-                    "ultimo_concurso": 7176
+                    "repeticoes": 480,
+                    "atraso": 0,
+                    "ultimo_concurso": 7192
                 },
                 {
                     "valor": "06",
                     "repeticoes": 449,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 7182
                 },
                 {
                     "valor": "07",
                     "repeticoes": 428,
-                    "atraso": 21,
+                    "atraso": 22,
                     "ultimo_concurso": 7170
                 },
                 {
                     "valor": "08",
                     "repeticoes": 436,
-                    "atraso": 37,
+                    "atraso": 38,
                     "ultimo_concurso": 7154
                 },
                 {
                     "valor": "09",
                     "repeticoes": 473,
-                    "atraso": 24,
+                    "atraso": 25,
                     "ultimo_concurso": 7167
                 },
                 {
                     "valor": "10",
                     "repeticoes": 463,
-                    "atraso": 48,
+                    "atraso": 49,
                     "ultimo_concurso": 7143
                 },
                 {
                     "valor": "11",
                     "repeticoes": 438,
-                    "atraso": 19,
+                    "atraso": 20,
                     "ultimo_concurso": 7172
                 },
                 {
                     "valor": "12",
                     "repeticoes": 452,
-                    "atraso": 35,
+                    "atraso": 36,
                     "ultimo_concurso": 7156
                 },
                 {
                     "valor": "13",
                     "repeticoes": 462,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 7185
                 },
                 {
                     "valor": "14",
                     "repeticoes": 468,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 7188
                 },
                 {
                     "valor": "15",
                     "repeticoes": 475,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 7187
                 },
                 {
                     "valor": "16",
                     "repeticoes": 485,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 7182
                 },
                 {
                     "valor": "17",
                     "repeticoes": 426,
-                    "atraso": 23,
+                    "atraso": 24,
                     "ultimo_concurso": 7168
                 },
                 {
                     "valor": "18",
                     "repeticoes": 470,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 7185
                 },
                 {
                     "valor": "19",
                     "repeticoes": 455,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 7187
                 },
                 {
                     "valor": "20",
                     "repeticoes": 422,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 7179
                 },
                 {
                     "valor": "21",
                     "repeticoes": 435,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 7189
                 },
                 {
                     "valor": "22",
                     "repeticoes": 427,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 7186
                 },
                 {
                     "valor": "23",
-                    "repeticoes": 442,
-                    "atraso": 5,
-                    "ultimo_concurso": 7186
+                    "repeticoes": 443,
+                    "atraso": 0,
+                    "ultimo_concurso": 7192
                 },
                 {
                     "valor": "24",
-                    "repeticoes": 443,
+                    "repeticoes": 444,
                     "atraso": 0,
-                    "ultimo_concurso": 7191
+                    "ultimo_concurso": 7192
                 },
                 {
                     "valor": "25",
                     "repeticoes": 420,
-                    "atraso": 20,
+                    "atraso": 21,
                     "ultimo_concurso": 7171
                 },
                 {
                     "valor": "26",
                     "repeticoes": 499,
-                    "atraso": 13,
+                    "atraso": 14,
                     "ultimo_concurso": 7178
                 },
                 {
                     "valor": "27",
                     "repeticoes": 440,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 7188
                 },
                 {
                     "valor": "28",
                     "repeticoes": 429,
-                    "atraso": 16,
+                    "atraso": 17,
                     "ultimo_concurso": 7175
                 },
                 {
                     "valor": "29",
                     "repeticoes": 484,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 7182
                 },
                 {
                     "valor": "30",
                     "repeticoes": 425,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 7180
                 },
                 {
                     "valor": "31",
                     "repeticoes": 481,
-                    "atraso": 17,
+                    "atraso": 18,
                     "ultimo_concurso": 7174
                 },
                 {
                     "valor": "32",
                     "repeticoes": 429,
-                    "atraso": 47,
+                    "atraso": 48,
                     "ultimo_concurso": 7144
                 },
                 {
                     "valor": "33",
                     "repeticoes": 473,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 7189
                 },
                 {
                     "valor": "34",
                     "repeticoes": 443,
-                    "atraso": 14,
+                    "atraso": 15,
                     "ultimo_concurso": 7177
                 },
                 {
                     "valor": "35",
                     "repeticoes": 424,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 7183
                 },
                 {
                     "valor": "36",
                     "repeticoes": 433,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 7184
                 },
                 {
                     "valor": "37",
                     "repeticoes": 461,
-                    "atraso": 15,
+                    "atraso": 16,
                     "ultimo_concurso": 7176
                 },
                 {
                     "valor": "38",
                     "repeticoes": 464,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 7190
                 },
                 {
                     "valor": "39",
                     "repeticoes": 476,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 7186
                 },
                 {
                     "valor": "40",
                     "repeticoes": 458,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 7183
                 },
                 {
                     "valor": "41",
                     "repeticoes": 435,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 7186
                 },
                 {
                     "valor": "42",
                     "repeticoes": 477,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 7184
                 },
                 {
                     "valor": "43",
                     "repeticoes": 442,
-                    "atraso": 32,
+                    "atraso": 33,
                     "ultimo_concurso": 7159
                 },
                 {
                     "valor": "44",
                     "repeticoes": 490,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 7187
                 },
                 {
                     "valor": "45",
                     "repeticoes": 449,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 7191
                 },
                 {
                     "valor": "46",
                     "repeticoes": 442,
-                    "atraso": 29,
+                    "atraso": 30,
                     "ultimo_concurso": 7162
                 },
                 {
                     "valor": "47",
                     "repeticoes": 398,
-                    "atraso": 26,
+                    "atraso": 27,
                     "ultimo_concurso": 7165
                 },
                 {
                     "valor": "48",
                     "repeticoes": 409,
-                    "atraso": 13,
+                    "atraso": 14,
                     "ultimo_concurso": 7178
                 },
                 {
                     "valor": "49",
                     "repeticoes": 489,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 7181
                 },
                 {
                     "valor": "50",
                     "repeticoes": 429,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 7188
                 },
                 {
                     "valor": "51",
                     "repeticoes": 439,
-                    "atraso": 32,
+                    "atraso": 33,
                     "ultimo_concurso": 7159
                 },
                 {
                     "valor": "52",
                     "repeticoes": 493,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 7187
                 },
                 {
                     "valor": "53",
-                    "repeticoes": 480,
-                    "atraso": 4,
-                    "ultimo_concurso": 7187
+                    "repeticoes": 481,
+                    "atraso": 0,
+                    "ultimo_concurso": 7192
                 },
                 {
                     "valor": "54",
                     "repeticoes": 462,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 7191
                 },
                 {
                     "valor": "55",
                     "repeticoes": 451,
-                    "atraso": 28,
+                    "atraso": 29,
                     "ultimo_concurso": 7163
                 },
                 {
                     "valor": "56",
                     "repeticoes": 477,
-                    "atraso": 50,
+                    "atraso": 51,
                     "ultimo_concurso": 7141
                 },
                 {
                     "valor": "57",
                     "repeticoes": 448,
-                    "atraso": 20,
+                    "atraso": 21,
                     "ultimo_concurso": 7171
                 },
                 {
                     "valor": "58",
                     "repeticoes": 415,
-                    "atraso": 26,
+                    "atraso": 27,
                     "ultimo_concurso": 7165
                 },
                 {
                     "valor": "59",
-                    "repeticoes": 442,
-                    "atraso": 14,
-                    "ultimo_concurso": 7177
+                    "repeticoes": 443,
+                    "atraso": 0,
+                    "ultimo_concurso": 7192
                 },
                 {
                     "valor": "60",
                     "repeticoes": 453,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 7190
                 },
                 {
                     "valor": "61",
                     "repeticoes": 469,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 7181
                 },
                 {
                     "valor": "62",
                     "repeticoes": 441,
-                    "atraso": 27,
+                    "atraso": 28,
                     "ultimo_concurso": 7164
                 },
                 {
                     "valor": "63",
                     "repeticoes": 439,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 7181
                 },
                 {
                     "valor": "64",
                     "repeticoes": 449,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 7189
                 },
                 {
                     "valor": "65",
                     "repeticoes": 413,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 7190
                 },
                 {
                     "valor": "66",
                     "repeticoes": 474,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 7191
                 },
                 {
                     "valor": "67",
                     "repeticoes": 417,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 7190
                 },
                 {
                     "valor": "68",
                     "repeticoes": 422,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 7179
                 },
                 {
                     "valor": "69",
                     "repeticoes": 432,
-                    "atraso": 16,
+                    "atraso": 17,
                     "ultimo_concurso": 7175
                 },
                 {
                     "valor": "70",
                     "repeticoes": 457,
-                    "atraso": 47,
+                    "atraso": 48,
                     "ultimo_concurso": 7144
                 },
                 {
                     "valor": "71",
                     "repeticoes": 447,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 7183
                 },
                 {
                     "valor": "72",
                     "repeticoes": 459,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 7186
                 },
                 {
                     "valor": "73",
                     "repeticoes": 460,
-                    "atraso": 63,
+                    "atraso": 64,
                     "ultimo_concurso": 7128
                 },
                 {
                     "valor": "74",
                     "repeticoes": 450,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 7180
                 },
                 {
                     "valor": "75",
                     "repeticoes": 446,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 7189
                 },
                 {
                     "valor": "76",
                     "repeticoes": 436,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 7185
                 },
                 {
                     "valor": "77",
                     "repeticoes": 442,
-                    "atraso": 26,
+                    "atraso": 27,
                     "ultimo_concurso": 7165
                 },
                 {
                     "valor": "78",
                     "repeticoes": 445,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 7185
                 },
                 {
                     "valor": "79",
                     "repeticoes": 447,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 7184
                 },
                 {
                     "valor": "80",
                     "repeticoes": 435,
-                    "atraso": 22,
+                    "atraso": 23,
                     "ultimo_concurso": 7169
                 }
             ],
             "especiais": []
         },
         "lotofacil": {
-            "ultimo_concurso_processado": 3859,
+            "ultimo_concurso_processado": 3860,
             "dezenas": [
                 {
                     "valor": "01",
                     "repeticoes": 2336,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3857
                 },
                 {
                     "valor": "02",
-                    "repeticoes": 2304,
+                    "repeticoes": 2305,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "03",
-                    "repeticoes": 2326,
+                    "repeticoes": 2327,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "04",
-                    "repeticoes": 2332,
+                    "repeticoes": 2333,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "05",
-                    "repeticoes": 2331,
-                    "atraso": 1,
-                    "ultimo_concurso": 3858
+                    "repeticoes": 2332,
+                    "atraso": 0,
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "06",
                     "repeticoes": 2270,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3859
                 },
                 {
                     "valor": "07",
-                    "repeticoes": 2275,
-                    "atraso": 3,
-                    "ultimo_concurso": 3856
+                    "repeticoes": 2276,
+                    "atraso": 0,
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "08",
                     "repeticoes": 2242,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3859
                 },
                 {
                     "valor": "09",
-                    "repeticoes": 2299,
-                    "atraso": 1,
-                    "ultimo_concurso": 3858
+                    "repeticoes": 2300,
+                    "atraso": 0,
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "10",
-                    "repeticoes": 2393,
+                    "repeticoes": 2394,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "11",
                     "repeticoes": 2372,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3858
                 },
                 {
                     "valor": "12",
-                    "repeticoes": 2319,
-                    "atraso": 1,
-                    "ultimo_concurso": 3858
+                    "repeticoes": 2320,
+                    "atraso": 0,
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "13",
                     "repeticoes": 2353,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3858
                 },
                 {
                     "valor": "14",
                     "repeticoes": 2333,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3859
                 },
                 {
                     "valor": "15",
                     "repeticoes": 2313,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3857
                 },
                 {
                     "valor": "16",
-                    "repeticoes": 2211,
-                    "atraso": 1,
-                    "ultimo_concurso": 3858
+                    "repeticoes": 2212,
+                    "atraso": 0,
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "17",
-                    "repeticoes": 2267,
+                    "repeticoes": 2268,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "18",
-                    "repeticoes": 2294,
+                    "repeticoes": 2295,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "19",
-                    "repeticoes": 2300,
+                    "repeticoes": 2301,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "20",
-                    "repeticoes": 2404,
+                    "repeticoes": 2405,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "21",
                     "repeticoes": 2294,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3859
                 },
                 {
                     "valor": "22",
-                    "repeticoes": 2302,
+                    "repeticoes": 2303,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 },
                 {
                     "valor": "23",
                     "repeticoes": 2273,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3859
                 },
                 {
                     "valor": "24",
                     "repeticoes": 2347,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3858
                 },
                 {
                     "valor": "25",
-                    "repeticoes": 2395,
+                    "repeticoes": 2396,
                     "atraso": 0,
-                    "ultimo_concurso": 3859
+                    "ultimo_concurso": 3860
                 }
             ],
             "especiais": []
         },
         "lotomania": {
-            "ultimo_concurso_processado": 3013,
+            "ultimo_concurso_processado": 3014,
             "dezenas": [
                 {
                     "valor": "00",
                     "repeticoes": 601,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "01",
                     "repeticoes": 598,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3006
                 },
                 {
                     "valor": "02",
                     "repeticoes": 598,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3009
                 },
                 {
                     "valor": "03",
                     "repeticoes": 592,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "04",
                     "repeticoes": 628,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "05",
                     "repeticoes": 607,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 3005
                 },
                 {
                     "valor": "06",
                     "repeticoes": 619,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "07",
                     "repeticoes": 605,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "08",
                     "repeticoes": 592,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "09",
                     "repeticoes": 596,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3008
                 },
                 {
                     "valor": "10",
                     "repeticoes": 595,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "11",
-                    "repeticoes": 637,
-                    "atraso": 3,
-                    "ultimo_concurso": 3010
+                    "repeticoes": 638,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "12",
                     "repeticoes": 606,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "13",
                     "repeticoes": 625,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "14",
                     "repeticoes": 604,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "15",
                     "repeticoes": 594,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "16",
-                    "repeticoes": 600,
-                    "atraso": 6,
-                    "ultimo_concurso": 3007
+                    "repeticoes": 601,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "17",
                     "repeticoes": 617,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "18",
                     "repeticoes": 604,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "19",
                     "repeticoes": 610,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "20",
                     "repeticoes": 607,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "21",
                     "repeticoes": 568,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "22",
                     "repeticoes": 579,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3007
                 },
                 {
                     "valor": "23",
                     "repeticoes": 595,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "24",
                     "repeticoes": 634,
-                    "atraso": 13,
+                    "atraso": 14,
                     "ultimo_concurso": 3000
                 },
                 {
                     "valor": "25",
                     "repeticoes": 607,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 3001
                 },
                 {
                     "valor": "26",
                     "repeticoes": 632,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "27",
                     "repeticoes": 588,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "28",
                     "repeticoes": 595,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "29",
                     "repeticoes": 619,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "30",
                     "repeticoes": 598,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "31",
-                    "repeticoes": 630,
-                    "atraso": 1,
-                    "ultimo_concurso": 3012
+                    "repeticoes": 631,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "32",
-                    "repeticoes": 582,
+                    "repeticoes": 583,
                     "atraso": 0,
-                    "ultimo_concurso": 3013
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "33",
                     "repeticoes": 575,
-                    "atraso": 18,
+                    "atraso": 19,
                     "ultimo_concurso": 2995
                 },
                 {
                     "valor": "34",
                     "repeticoes": 600,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "35",
                     "repeticoes": 601,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 3004
                 },
                 {
                     "valor": "36",
                     "repeticoes": 585,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "37",
                     "repeticoes": 601,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "38",
                     "repeticoes": 637,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3009
                 },
                 {
                     "valor": "39",
                     "repeticoes": 583,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "40",
                     "repeticoes": 584,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3007
                 },
                 {
                     "valor": "41",
-                    "repeticoes": 635,
-                    "atraso": 11,
-                    "ultimo_concurso": 3002
+                    "repeticoes": 636,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "42",
                     "repeticoes": 622,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "43",
                     "repeticoes": 660,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "44",
                     "repeticoes": 629,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "45",
                     "repeticoes": 605,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 3005
                 },
                 {
                     "valor": "46",
                     "repeticoes": 588,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 3005
                 },
                 {
                     "valor": "47",
                     "repeticoes": 655,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "48",
                     "repeticoes": 637,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "49",
-                    "repeticoes": 644,
-                    "atraso": 2,
-                    "ultimo_concurso": 3011
+                    "repeticoes": 645,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "50",
-                    "repeticoes": 595,
-                    "atraso": 4,
-                    "ultimo_concurso": 3009
+                    "repeticoes": 596,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "51",
-                    "repeticoes": 608,
-                    "atraso": 3,
-                    "ultimo_concurso": 3010
+                    "repeticoes": 609,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "52",
                     "repeticoes": 541,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 3005
                 },
                 {
                     "valor": "53",
                     "repeticoes": 617,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "54",
                     "repeticoes": 645,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "55",
                     "repeticoes": 593,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "56",
-                    "repeticoes": 569,
-                    "atraso": 3,
-                    "ultimo_concurso": 3010
+                    "repeticoes": 570,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "57",
                     "repeticoes": 558,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "58",
                     "repeticoes": 594,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3007
                 },
                 {
                     "valor": "59",
-                    "repeticoes": 563,
-                    "atraso": 7,
-                    "ultimo_concurso": 3006
+                    "repeticoes": 564,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "60",
                     "repeticoes": 581,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "61",
                     "repeticoes": 620,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3008
                 },
                 {
                     "valor": "62",
-                    "repeticoes": 592,
+                    "repeticoes": 593,
                     "atraso": 0,
-                    "ultimo_concurso": 3013
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "63",
-                    "repeticoes": 582,
-                    "atraso": 1,
-                    "ultimo_concurso": 3012
+                    "repeticoes": 583,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "64",
                     "repeticoes": 620,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "65",
-                    "repeticoes": 585,
-                    "atraso": 4,
-                    "ultimo_concurso": 3009
+                    "repeticoes": 586,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "66",
                     "repeticoes": 594,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3009
                 },
                 {
                     "valor": "67",
-                    "repeticoes": 614,
-                    "atraso": 6,
-                    "ultimo_concurso": 3007
+                    "repeticoes": 615,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "68",
                     "repeticoes": 609,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "69",
                     "repeticoes": 589,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3008
                 },
                 {
                     "valor": "70",
                     "repeticoes": 573,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "71",
                     "repeticoes": 590,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 3003
                 },
                 {
                     "valor": "72",
                     "repeticoes": 589,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3009
                 },
                 {
                     "valor": "73",
                     "repeticoes": 608,
-                    "atraso": 11,
+                    "atraso": 12,
                     "ultimo_concurso": 3002
                 },
                 {
                     "valor": "74",
                     "repeticoes": 613,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "75",
                     "repeticoes": 587,
-                    "atraso": 8,
+                    "atraso": 9,
                     "ultimo_concurso": 3005
                 },
                 {
                     "valor": "76",
                     "repeticoes": 629,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "77",
                     "repeticoes": 589,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 3004
                 },
                 {
                     "valor": "78",
                     "repeticoes": 607,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "79",
                     "repeticoes": 609,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "80",
                     "repeticoes": 590,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3007
                 },
                 {
                     "valor": "81",
                     "repeticoes": 598,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3006
                 },
                 {
                     "valor": "82",
-                    "repeticoes": 624,
-                    "atraso": 9,
-                    "ultimo_concurso": 3004
+                    "repeticoes": 625,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "83",
                     "repeticoes": 607,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3006
                 },
                 {
                     "valor": "84",
                     "repeticoes": 579,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "85",
                     "repeticoes": 626,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "86",
                     "repeticoes": 603,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 },
                 {
                     "valor": "87",
                     "repeticoes": 607,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3011
                 },
                 {
                     "valor": "88",
-                    "repeticoes": 587,
-                    "atraso": 6,
-                    "ultimo_concurso": 3007
+                    "repeticoes": 588,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "89",
                     "repeticoes": 580,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3009
                 },
                 {
                     "valor": "90",
                     "repeticoes": 613,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3013
                 },
                 {
                     "valor": "91",
                     "repeticoes": 618,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3010
                 },
                 {
                     "valor": "92",
-                    "repeticoes": 643,
-                    "atraso": 2,
-                    "ultimo_concurso": 3011
+                    "repeticoes": 644,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "93",
-                    "repeticoes": 623,
-                    "atraso": 2,
-                    "ultimo_concurso": 3011
+                    "repeticoes": 624,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "94",
                     "repeticoes": 573,
-                    "atraso": 9,
+                    "atraso": 10,
                     "ultimo_concurso": 3004
                 },
                 {
                     "valor": "95",
-                    "repeticoes": 615,
-                    "atraso": 2,
-                    "ultimo_concurso": 3011
+                    "repeticoes": 616,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "96",
-                    "repeticoes": 544,
-                    "atraso": 1,
-                    "ultimo_concurso": 3012
+                    "repeticoes": 545,
+                    "atraso": 0,
+                    "ultimo_concurso": 3014
                 },
                 {
                     "valor": "97",
                     "repeticoes": 576,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3006
                 },
                 {
                     "valor": "98",
                     "repeticoes": 572,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 3003
                 },
                 {
                     "valor": "99",
                     "repeticoes": 616,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3012
                 }
             ],
             "especiais": []
         },
         "duplasena": {
-            "ultimo_concurso_processado": 3046,
+            "ultimo_concurso_processado": 3047,
             "dezenas": [
                 {
                     "valor": "01",
                     "repeticoes": 685,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3040
                 },
                 {
                     "valor": "02",
                     "repeticoes": 748,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3044
                 },
                 {
                     "valor": "03",
                     "repeticoes": 732,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3042
                 },
                 {
                     "valor": "04",
                     "repeticoes": 724,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3043
                 },
                 {
                     "valor": "05",
                     "repeticoes": 752,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3044
                 },
                 {
                     "valor": "06",
                     "repeticoes": 740,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "07",
                     "repeticoes": 713,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "08",
                     "repeticoes": 742,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "09",
-                    "repeticoes": 749,
-                    "atraso": 10,
-                    "ultimo_concurso": 3036
+                    "repeticoes": 750,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "10",
                     "repeticoes": 753,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "11",
                     "repeticoes": 756,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 3034
                 },
                 {
                     "valor": "12",
                     "repeticoes": 729,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3044
                 },
                 {
                     "valor": "13",
                     "repeticoes": 707,
-                    "atraso": 10,
+                    "atraso": 11,
                     "ultimo_concurso": 3036
                 },
                 {
                     "valor": "14",
                     "repeticoes": 740,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3043
                 },
                 {
                     "valor": "15",
-                    "repeticoes": 712,
+                    "repeticoes": 713,
                     "atraso": 0,
-                    "ultimo_concurso": 3046
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "16",
-                    "repeticoes": 699,
-                    "atraso": 3,
-                    "ultimo_concurso": 3043
+                    "repeticoes": 700,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "17",
                     "repeticoes": 690,
-                    "atraso": 16,
+                    "atraso": 17,
                     "ultimo_concurso": 3030
                 },
                 {
                     "valor": "18",
                     "repeticoes": 771,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3039
                 },
                 {
                     "valor": "19",
-                    "repeticoes": 735,
-                    "atraso": 2,
-                    "ultimo_concurso": 3044
+                    "repeticoes": 736,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "20",
                     "repeticoes": 734,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3039
                 },
                 {
                     "valor": "21",
                     "repeticoes": 743,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "22",
                     "repeticoes": 735,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "23",
                     "repeticoes": 717,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "24",
                     "repeticoes": 689,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3041
                 },
                 {
                     "valor": "25",
-                    "repeticoes": 735,
-                    "atraso": 1,
-                    "ultimo_concurso": 3045
+                    "repeticoes": 736,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "26",
                     "repeticoes": 698,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "27",
                     "repeticoes": 684,
-                    "atraso": 4,
+                    "atraso": 5,
                     "ultimo_concurso": 3042
                 },
                 {
                     "valor": "28",
                     "repeticoes": 711,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3041
                 },
                 {
                     "valor": "29",
                     "repeticoes": 692,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3043
                 },
                 {
                     "valor": "30",
                     "repeticoes": 777,
-                    "atraso": 12,
+                    "atraso": 13,
                     "ultimo_concurso": 3034
                 },
                 {
                     "valor": "31",
                     "repeticoes": 763,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "32",
-                    "repeticoes": 721,
-                    "atraso": 1,
-                    "ultimo_concurso": 3045
+                    "repeticoes": 723,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "33",
                     "repeticoes": 753,
-                    "atraso": 7,
+                    "atraso": 8,
                     "ultimo_concurso": 3039
                 },
                 {
                     "valor": "34",
-                    "repeticoes": 721,
-                    "atraso": 8,
-                    "ultimo_concurso": 3038
+                    "repeticoes": 723,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "35",
                     "repeticoes": 768,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "36",
-                    "repeticoes": 789,
-                    "atraso": 5,
-                    "ultimo_concurso": 3041
+                    "repeticoes": 790,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "37",
                     "repeticoes": 699,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "38",
-                    "repeticoes": 714,
-                    "atraso": 11,
-                    "ultimo_concurso": 3035
+                    "repeticoes": 716,
+                    "atraso": 0,
+                    "ultimo_concurso": 3047
                 },
                 {
                     "valor": "39",
                     "repeticoes": 780,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "40",
                     "repeticoes": 697,
-                    "atraso": 6,
+                    "atraso": 7,
                     "ultimo_concurso": 3040
                 },
                 {
                     "valor": "41",
                     "repeticoes": 739,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "42",
                     "repeticoes": 751,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "43",
                     "repeticoes": 722,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3044
                 },
                 {
                     "valor": "44",
                     "repeticoes": 747,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "45",
                     "repeticoes": 743,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "46",
                     "repeticoes": 765,
-                    "atraso": 3,
+                    "atraso": 4,
                     "ultimo_concurso": 3043
                 },
                 {
                     "valor": "47",
                     "repeticoes": 715,
-                    "atraso": 1,
+                    "atraso": 2,
                     "ultimo_concurso": 3045
                 },
                 {
                     "valor": "48",
                     "repeticoes": 693,
-                    "atraso": 2,
+                    "atraso": 3,
                     "ultimo_concurso": 3044
                 },
                 {
                     "valor": "49",
                     "repeticoes": 759,
-                    "atraso": 0,
+                    "atraso": 1,
                     "ultimo_concurso": 3046
                 },
                 {
                     "valor": "50",
                     "repeticoes": 721,
-                    "atraso": 5,
+                    "atraso": 6,
                     "ultimo_concurso": 3041
                 }
             ],
