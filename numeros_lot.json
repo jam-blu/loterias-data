@@ -5303,6 +5303,54 @@
     "diadesorte": [
         {
             "identificacao": {
+                "concurso": 1380,
+                "data": "23/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "03",
+                    "04",
+                    "09",
+                    "17",
+                    "23",
+                    "25",
+                    "26"
+                ],
+                "campos_especiais": [
+                    "Outubro"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 63,
+                    "valor_individual": 2356.14
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 2493,
+                    "valor_individual": 25.0
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 26924,
+                    "valor_individual": 5.0
+                },
+                {
+                    "faixa_nome": "Mês da Sorte",
+                    "ganhadores": 79440,
+                    "valor_individual": 2.5
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 1379,
                 "data": "22/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
