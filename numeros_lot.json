@@ -3199,6 +3199,59 @@
     "timemania": [
         {
             "identificacao": {
+                "concurso": 2485,
+                "data": "24/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "03",
+                    "14",
+                    "15",
+                    "17",
+                    "42",
+                    "56",
+                    "70"
+                ],
+                "campos_especiais": [
+                    "CEARA /CE"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 57,
+                    "valor_individual": 1583.69
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 1256,
+                    "valor_individual": 10.5
+                },
+                {
+                    "faixa_nome": "3 acertos",
+                    "ganhadores": 11287,
+                    "valor_individual": 3.5
+                },
+                {
+                    "faixa_nome": "Time do Coração",
+                    "ganhadores": 3293,
+                    "valor_individual": 8.5
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 2484,
                 "data": "22/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
@@ -5213,6 +5266,54 @@
         }
     ],
     "diadesorte": [
+        {
+            "identificacao": {
+                "concurso": 1381,
+                "data": "24/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "04",
+                    "08",
+                    "15",
+                    "20",
+                    "22",
+                    "26",
+                    "30"
+                ],
+                "campos_especiais": [
+                    "Outubro"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 56,
+                    "valor_individual": 1912.16
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 1779,
+                    "valor_individual": 25.0
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 20178,
+                    "valor_individual": 5.0
+                },
+                {
+                    "faixa_nome": "Mês da Sorte",
+                    "ganhadores": 75677,
+                    "valor_individual": 2.5
+                }
+            ]
+        },
         {
             "identificacao": {
                 "concurso": 1380,
