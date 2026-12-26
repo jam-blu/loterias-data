@@ -8817,54 +8817,6 @@
                     "valor_individual": 2.5
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 1307,
-                "data": "25/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "03",
-                    "04",
-                    "09",
-                    "11",
-                    "27",
-                    "31"
-                ],
-                "campos_especiais": [
-                    "Janeiro"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 27,
-                    "valor_individual": 2475.21
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 872,
-                    "valor_individual": 25.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 11433,
-                    "valor_individual": 5.0
-                },
-                {
-                    "faixa_nome": "Mês da Sorte",
-                    "ganhadores": 27380,
-                    "valor_individual": 2.5
-                }
-            ]
         }
     ],
     "supersete": [
@@ -10474,52 +10426,6 @@
                 {
                     "faixa_nome": "3 acertos",
                     "ganhadores": 12779,
-                    "valor_individual": 6.0
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 903,
-                "data": "25/09/2026",
-                "local": "Espaço da Sorte em SAO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "19",
-                    "22",
-                    "34",
-                    "47",
-                    "55",
-                    "65",
-                    "72"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 1,
-                    "valor_individual": 68192.86
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 78,
-                    "valor_individual": 1248.95
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 1367,
-                    "valor_individual": 71.26
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 12193,
                     "valor_individual": 6.0
                 }
             ]
@@ -13175,45 +13081,6 @@
                     "faixa_nome": "2 acertos",
                     "ganhadores": 87878,
                     "valor_individual": 5.06
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 7127,
-                "data": "25/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "08",
-                    "51",
-                    "57",
-                    "63"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 36,
-                    "valor_individual": 11926.82
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 2910,
-                    "valor_individual": 140.52
-                },
-                {
-                    "faixa_nome": "2 acertos",
-                    "ganhadores": 81846,
-                    "valor_individual": 4.99
                 }
             ]
         }
@@ -17214,60 +17081,6 @@
                     "valor_individual": 7.0
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3789,
-                "data": "25/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "06",
-                    "07",
-                    "08",
-                    "09",
-                    "11",
-                    "12",
-                    "13",
-                    "14",
-                    "15",
-                    "16",
-                    "17",
-                    "18",
-                    "19",
-                    "23",
-                    "25"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "15 acertos",
-                    "ganhadores": 1,
-                    "valor_individual": 8055220.68
-                },
-                {
-                    "faixa_nome": "14 acertos",
-                    "ganhadores": 526,
-                    "valor_individual": 2259.58
-                },
-                {
-                    "faixa_nome": "13 acertos",
-                    "ganhadores": 18700,
-                    "valor_individual": 35.0
-                },
-                {
-                    "faixa_nome": "12 acertos",
-                    "ganhadores": 165168,
-                    "valor_individual": 14.0
-                },
-                {
-                    "faixa_nome": "11 acertos",
-                    "ganhadores": 1023464,
-                    "valor_individual": 7.0
-                }
-            ]
         }
     ],
     "lotomania": [
@@ -19685,75 +19498,6 @@
                     "valor_individual": 0.0
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 2980,
-                "data": "25/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "06",
-                    "13",
-                    "16",
-                    "25",
-                    "33",
-                    "38",
-                    "40",
-                    "48",
-                    "56",
-                    "57",
-                    "68",
-                    "78",
-                    "79",
-                    "80",
-                    "85",
-                    "87",
-                    "89",
-                    "91",
-                    "98",
-                    "99"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "20 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "19 acertos",
-                    "ganhadores": 2,
-                    "valor_individual": 119392.87
-                },
-                {
-                    "faixa_nome": "18 acertos",
-                    "ganhadores": 61,
-                    "valor_individual": 2446.57
-                },
-                {
-                    "faixa_nome": "17 acertos",
-                    "ganhadores": 549,
-                    "valor_individual": 271.84
-                },
-                {
-                    "faixa_nome": "16 acertos",
-                    "ganhadores": 3346,
-                    "valor_individual": 44.6
-                },
-                {
-                    "faixa_nome": "15 acertos",
-                    "ganhadores": 14845,
-                    "valor_individual": 10.05
-                },
-                {
-                    "faixa_nome": "0 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                }
-            ]
         }
     ],
     "duplasena": [
@@ -22064,72 +21808,6 @@
                     "faixa_nome": "3 acertos",
                     "ganhadores": 13874,
                     "valor_individual": 3.29
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3013,
-                "data": "25/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "06",
-                    "13",
-                    "34",
-                    "35",
-                    "39",
-                    "43",
-                    "02",
-                    "12",
-                    "21",
-                    "24",
-                    "37",
-                    "44"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 17,
-                    "valor_individual": 4416.77
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 758,
-                    "valor_individual": 113.2
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 14046,
-                    "valor_individual": 3.05
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 14,
-                    "valor_individual": 4826.9
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 751,
-                    "valor_individual": 114.26
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 13489,
-                    "valor_individual": 3.18
                 }
             ]
         }
