@@ -1259,41 +1259,6 @@
                     "valor_individual": 727.39
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3063,
-                "data": "27/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "05",
-                    "35",
-                    "36",
-                    "41",
-                    "43",
-                    "48"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 29,
-                    "valor_individual": 73111.35
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 2642,
-                    "valor_individual": 1322.81
-                }
-            ]
         }
     ],
     "maismilionaria": [
@@ -3118,79 +3083,6 @@
                 {
                     "faixa_nome": "2 acertos + 1 trevo",
                     "ganhadores": 113062,
-                    "valor_individual": 6.0
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 393,
-                "data": "27/09/2026",
-                "local": "Espaço da Sorte em SAO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "02",
-                    "15",
-                    "17",
-                    "26",
-                    "29",
-                    "32"
-                ],
-                "campos_especiais": [
-                    "4",
-                    "5"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "6 acertos + 2 trevos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos + 1 ou nenhum trevo",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos + 2 trevos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos + 1 ou nenhum trevo",
-                    "ganhadores": 30,
-                    "valor_individual": 18345.35
-                },
-                {
-                    "faixa_nome": "4 acertos + 2 trevos",
-                    "ganhadores": 107,
-                    "valor_individual": 1695.67
-                },
-                {
-                    "faixa_nome": "4 acertos + 1 ou nenhum trevo",
-                    "ganhadores": 1430,
-                    "valor_individual": 126.87
-                },
-                {
-                    "faixa_nome": "3 acertos + 2 trevos",
-                    "ganhadores": 1677,
-                    "valor_individual": 50.0
-                },
-                {
-                    "faixa_nome": "3 acertos + 1 trevo",
-                    "ganhadores": 15588,
-                    "valor_individual": 24.0
-                },
-                {
-                    "faixa_nome": "2 acertos + 2 trevos",
-                    "ganhadores": 12487,
-                    "valor_individual": 12.0
-                },
-                {
-                    "faixa_nome": "2 acertos + 1 trevo",
-                    "ganhadores": 121302,
                     "valor_individual": 6.0
                 }
             ]
@@ -5207,59 +5099,6 @@
                 {
                     "faixa_nome": "Time do Coração",
                     "ganhadores": 13080,
-                    "valor_individual": 8.5
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 2447,
-                "data": "27/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "10",
-                    "20",
-                    "25",
-                    "30",
-                    "33",
-                    "34"
-                ],
-                "campos_especiais": [
-                    "SAO PAULO /SP"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 4,
-                    "valor_individual": 35641.27
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 209,
-                    "valor_individual": 974.47
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 3346,
-                    "valor_individual": 10.5
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 28736,
-                    "valor_individual": 3.5
-                },
-                {
-                    "faixa_nome": "Time do Coração",
-                    "ganhadores": 20260,
                     "valor_individual": 8.5
                 }
             ]
@@ -8766,54 +8605,6 @@
                 {
                     "faixa_nome": "Mês da Sorte",
                     "ganhadores": 46298,
-                    "valor_individual": 2.5
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 1308,
-                "data": "27/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "04",
-                    "07",
-                    "09",
-                    "11",
-                    "16",
-                    "24",
-                    "28"
-                ],
-                "campos_especiais": [
-                    "Agosto"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 55,
-                    "valor_individual": 1914.41
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 1497,
-                    "valor_individual": 25.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 15618,
-                    "valor_individual": 5.0
-                },
-                {
-                    "faixa_nome": "Mês da Sorte",
-                    "ganhadores": 41791,
                     "valor_individual": 2.5
                 }
             ]
@@ -13044,45 +12835,6 @@
                     "valor_individual": 4.7
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 7128,
-                "data": "27/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "10",
-                    "44",
-                    "46",
-                    "70",
-                    "73"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 50,
-                    "valor_individual": 9349.65
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 3356,
-                    "valor_individual": 132.66
-                },
-                {
-                    "faixa_nome": "2 acertos",
-                    "ganhadores": 87878,
-                    "valor_individual": 5.06
-                }
-            ]
         }
     ],
     "lotofacil": [
@@ -17024,60 +16776,6 @@
                 {
                     "faixa_nome": "11 acertos",
                     "ganhadores": 442689,
-                    "valor_individual": 7.0
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3790,
-                "data": "27/09/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "03",
-                    "04",
-                    "05",
-                    "06",
-                    "07",
-                    "09",
-                    "11",
-                    "14",
-                    "15",
-                    "16",
-                    "17",
-                    "20",
-                    "21",
-                    "25"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "15 acertos",
-                    "ganhadores": 1,
-                    "valor_individual": 6473807.39
-                },
-                {
-                    "faixa_nome": "14 acertos",
-                    "ganhadores": 423,
-                    "valor_individual": 2094.06
-                },
-                {
-                    "faixa_nome": "13 acertos",
-                    "ganhadores": 14642,
-                    "valor_individual": 35.0
-                },
-                {
-                    "faixa_nome": "12 acertos",
-                    "ganhadores": 176691,
-                    "valor_individual": 14.0
-                },
-                {
-                    "faixa_nome": "11 acertos",
-                    "ganhadores": 928640,
                     "valor_individual": 7.0
                 }
             ]
