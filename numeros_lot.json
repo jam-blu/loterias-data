@@ -3129,6 +3129,59 @@
     "timemania": [
         {
             "identificacao": {
+                "concurso": 2487,
+                "data": "29/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "05",
+                    "09",
+                    "16",
+                    "38",
+                    "43",
+                    "49",
+                    "51"
+                ],
+                "campos_especiais": [
+                    "TOMBENSE /MG"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 1,
+                    "valor_individual": 76239.8
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 67,
+                    "valor_individual": 1625.58
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 1315,
+                    "valor_individual": 10.5
+                },
+                {
+                    "faixa_nome": "3 acertos",
+                    "ganhadores": 12762,
+                    "valor_individual": 3.5
+                },
+                {
+                    "faixa_nome": "Time do Coração",
+                    "ganhadores": 2288,
+                    "valor_individual": 8.5
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 2486,
                 "data": "27/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
@@ -5143,6 +5196,54 @@
         }
     ],
     "diadesorte": [
+        {
+            "identificacao": {
+                "concurso": 1384,
+                "data": "29/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "08",
+                    "09",
+                    "11",
+                    "25",
+                    "27",
+                    "29",
+                    "30"
+                ],
+                "campos_especiais": [
+                    "Agosto"
+                ]
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "7 acertos",
+                    "ganhadores": 1,
+                    "valor_individual": 2807926.57
+                },
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 56,
+                    "valor_individual": 3249.93
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 2591,
+                    "valor_individual": 25.0
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 35748,
+                    "valor_individual": 5.0
+                },
+                {
+                    "faixa_nome": "Mês da Sorte",
+                    "ganhadores": 105916,
+                    "valor_individual": 2.5
+                }
+            ]
+        },
         {
             "identificacao": {
                 "concurso": 1383,
@@ -10263,6 +10364,45 @@
     "quina": [
         {
             "identificacao": {
+                "concurso": 7198,
+                "data": "29/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "14",
+                    "21",
+                    "24",
+                    "66",
+                    "74"
+                ],
+                "campos_especiais": []
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 0,
+                    "valor_individual": 0.0
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 47,
+                    "valor_individual": 10218.88
+                },
+                {
+                    "faixa_nome": "3 acertos",
+                    "ganhadores": 3736,
+                    "valor_individual": 122.43
+                },
+                {
+                    "faixa_nome": "2 acertos",
+                    "ganhadores": 100412,
+                    "valor_individual": 4.55
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 7197,
                 "data": "28/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
@@ -12876,6 +13016,60 @@
         }
     ],
     "lotofacil": [
+        {
+            "identificacao": {
+                "concurso": 3866,
+                "data": "29/12/2026",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "01",
+                    "02",
+                    "05",
+                    "07",
+                    "09",
+                    "12",
+                    "13",
+                    "14",
+                    "15",
+                    "16",
+                    "20",
+                    "22",
+                    "23",
+                    "24",
+                    "25"
+                ],
+                "campos_especiais": []
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "15 acertos",
+                    "ganhadores": 2,
+                    "valor_individual": 736807.95
+                },
+                {
+                    "faixa_nome": "14 acertos",
+                    "ganhadores": 259,
+                    "valor_individual": 1704.26
+                },
+                {
+                    "faixa_nome": "13 acertos",
+                    "ganhadores": 8589,
+                    "valor_individual": 35.0
+                },
+                {
+                    "faixa_nome": "12 acertos",
+                    "ganhadores": 107443,
+                    "valor_individual": 14.0
+                },
+                {
+                    "faixa_nome": "11 acertos",
+                    "ganhadores": 578046,
+                    "valor_individual": 7.0
+                }
+            ]
+        },
         {
             "identificacao": {
                 "concurso": 3865,
