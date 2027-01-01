@@ -2,6 +2,41 @@
     "megasena": [
         {
             "identificacao": {
+                "concurso": 3100,
+                "data": "01/01/2027",
+                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
+            },
+            "resultados": {
+                "dezenas": [
+                    "05",
+                    "15",
+                    "35",
+                    "49",
+                    "54",
+                    "59"
+                ],
+                "campos_especiais": []
+            },
+            "financeiro": [
+                {
+                    "faixa_nome": "6 acertos",
+                    "ganhadores": 7,
+                    "valor_individual": 129299651.0
+                },
+                {
+                    "faixa_nome": "5 acertos",
+                    "ganhadores": 1927,
+                    "valor_individual": 20358.9
+                },
+                {
+                    "faixa_nome": "4 acertos",
+                    "ganhadores": 137101,
+                    "valor_individual": 408.78
+                }
+            ]
+        },
+        {
+            "identificacao": {
                 "concurso": 3099,
                 "data": "15/12/2026",
                 "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
