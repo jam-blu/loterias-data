@@ -1189,41 +1189,6 @@
                     "valor_individual": 608.56
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3065,
-                "data": "01/10/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "08",
-                    "10",
-                    "30",
-                    "38",
-                    "50",
-                    "53"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 47,
-                    "valor_individual": 49503.22
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 3642,
-                    "valor_individual": 1053.03
-                }
-            ]
         }
     ],
     "maismilionaria": [
@@ -5140,59 +5105,6 @@
                     "valor_individual": 8.5
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 2449,
-                "data": "01/10/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "02",
-                    "15",
-                    "20",
-                    "24",
-                    "31",
-                    "56",
-                    "57"
-                ],
-                "campos_especiais": [
-                    "PORTO VELHO /RO"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 2,
-                    "valor_individual": 81672.17
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 170,
-                    "valor_individual": 1372.64
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 2816,
-                    "valor_individual": 10.5
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 26597,
-                    "valor_individual": 3.5
-                },
-                {
-                    "faixa_nome": "Time do Coração",
-                    "ganhadores": 5863,
-                    "valor_individual": 8.5
-                }
-            ]
         }
     ],
     "diadesorte": [
@@ -8696,54 +8608,6 @@
                 {
                     "faixa_nome": "Mês da Sorte",
                     "ganhadores": 71878,
-                    "valor_individual": 2.5
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 1312,
-                "data": "01/10/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "02",
-                    "08",
-                    "15",
-                    "16",
-                    "19",
-                    "27",
-                    "30"
-                ],
-                "campos_especiais": [
-                    "Abril"
-                ]
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "7 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "6 acertos",
-                    "ganhadores": 39,
-                    "valor_individual": 3148.32
-                },
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 1919,
-                    "valor_individual": 25.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 22888,
-                    "valor_individual": 5.0
-                },
-                {
-                    "faixa_nome": "Mês da Sorte",
-                    "ganhadores": 70419,
                     "valor_individual": 2.5
                 }
             ]
@@ -12974,45 +12838,6 @@
                     "valor_individual": 4.84
                 }
             ]
-        },
-        {
-            "identificacao": {
-                "concurso": 7132,
-                "data": "01/10/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "23",
-                    "40",
-                    "57",
-                    "60",
-                    "74"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "5 acertos",
-                    "ganhadores": 0,
-                    "valor_individual": 0.0
-                },
-                {
-                    "faixa_nome": "4 acertos",
-                    "ganhadores": 41,
-                    "valor_individual": 12915.21
-                },
-                {
-                    "faixa_nome": "3 acertos",
-                    "ganhadores": 3344,
-                    "valor_individual": 150.8
-                },
-                {
-                    "faixa_nome": "2 acertos",
-                    "ganhadores": 91450,
-                    "valor_individual": 5.51
-                }
-            ]
         }
     ],
     "lotofacil": [
@@ -16954,60 +16779,6 @@
                 {
                     "faixa_nome": "11 acertos",
                     "ganhadores": 550687,
-                    "valor_individual": 7.0
-                }
-            ]
-        },
-        {
-            "identificacao": {
-                "concurso": 3794,
-                "data": "01/10/2026",
-                "local": "ESPAÇO DA SORTE em SÃO PAULO, SP"
-            },
-            "resultados": {
-                "dezenas": [
-                    "01",
-                    "03",
-                    "04",
-                    "05",
-                    "06",
-                    "08",
-                    "10",
-                    "12",
-                    "13",
-                    "15",
-                    "18",
-                    "19",
-                    "21",
-                    "23",
-                    "24"
-                ],
-                "campos_especiais": []
-            },
-            "financeiro": [
-                {
-                    "faixa_nome": "15 acertos",
-                    "ganhadores": 3,
-                    "valor_individual": 444649.02
-                },
-                {
-                    "faixa_nome": "14 acertos",
-                    "ganhadores": 407,
-                    "valor_individual": 981.74
-                },
-                {
-                    "faixa_nome": "13 acertos",
-                    "ganhadores": 9993,
-                    "valor_individual": 35.0
-                },
-                {
-                    "faixa_nome": "12 acertos",
-                    "ganhadores": 104431,
-                    "valor_individual": 14.0
-                },
-                {
-                    "faixa_nome": "11 acertos",
-                    "ganhadores": 511231,
                     "valor_individual": 7.0
                 }
             ]
